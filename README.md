@@ -2,7 +2,7 @@
 
 **AI Engineer** based in Buenos Aires, Argentina. I build LLM products that run in production and the tools and systems around them, from customer-facing agents to an inference engine written from scratch.
 
-[Website](https://www.martinezjaime.dev/en) · [LinkedIn](https://www.linkedin.com/in/martinez-jaime-marcos/) · [Email](mailto:martinezmarcostrabajo@gmail.com)
+[Portfolio](https://www.martinezjaime.dev/en) · [LinkedIn](https://www.linkedin.com/in/martinez-jaime-marcos/) · [Email](mailto:martinezmarcostrabajo@gmail.com)
 
 ## AI products
 
@@ -28,12 +28,6 @@ Used daily by two companies. In its AI invoice capture, code extracts the candid
 - **[Open Conjectures](https://github.com/martinezmarcos/open-conjectures)**: proofs and partial results in number theory and combinatorics, developed with Claude, with reproducible verification code. Proofs for five sequences are referenced in the OEIS.
 - **[Kerr](https://github.com/martinezmarcos/kerr-releases)**: real-time relativistic ray tracing of black holes on the GPU, in Rust, Bevy and WGSL.
 - **[confi](https://github.com/martinezmarcos/energia-devex)**: co-financed invoices on Cardano, with an Aiken validator. Hackathon project with Ignacio Aristegui.
-
-## How I build with LLMs
-
-- Code makes the decisions that matter; the model handles language.
-- Figures and claims are checked against real data before they reach a customer.
-- When the system is not sure, a person takes over.
 
 ## Stack
 
